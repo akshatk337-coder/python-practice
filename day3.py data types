@@ -1,0 +1,7 @@
+#integer print(4)
+#float print(4.5)
+#boolean print(True) (False) (None)
+#string ('meerut') ("meerut") ("""meerut""")
+#complex(4+5j)
+#sets print({1,2,3,4,5})
+#dict print({"name":"akshat","age":"26","gender":"male"})
